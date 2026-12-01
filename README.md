@@ -47,6 +47,7 @@ I play a lot of CS2 (Premier and FACEIT) and Dota 2 Turbo, and I always had a se
 - Stats from **Leetify** and **FACEIT**, and a local match archive.
 - **Demo analysis** after the match: deaths with no teammate near, deaths with a grenade still in hand, how you shoot (standing still on the first bullet, hits, head share), each round's buys, a utility map, a 2D replay with player cards and a round story, and a match card picture to share (no names or ids).
 - A **scoreboard of both teams** for each match: NZR, Leetify Rating, HLTV Rating 1.0, an approximate Rating 2.0, ADR, KAST, each player's Premier rating and the points won or lost, and the context of each kill (clutches, outnumbered, against better gear, eco, post-plant). FACEIT matches are listed too.
+- **Compare:** you next to each Premier band and FACEIT level in your own lobbies, and next to the pros (from demos you add, or Leetify), with a six-axis shape.
 - A match without a demo gets a **Download demo in CS2** button.
 
 **Dota 2** (normal and Turbo, detected automatically)
